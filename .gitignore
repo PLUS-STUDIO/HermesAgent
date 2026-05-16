@@ -1,0 +1,28 @@
+.DS_Store
+
+# Hermes runtime and local install
+.hermes-home/
+.vendor/
+
+# Secrets and local env
+.env
+.env.*
+!.env.example
+
+# Logs and caches
+logs/
+*.log
+.cache/
+.pytest_cache/
+__pycache__/
+
+# Node/Python dependencies
+node_modules/
+venv/
+.venv/
+dist/
+build/
+
+# Local editor state
+.idea/
+.vscode/
